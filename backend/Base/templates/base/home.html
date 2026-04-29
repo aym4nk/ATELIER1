@@ -1,0 +1,12 @@
+{% extends 'base/base.html' %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <h1 class="text-center">Welcome to SimpliCulinary</h1>
+    <p class="text-center">Discover our delicious products and enjoy your cooking experience!</p>
+    <div class="text-center mt-4">
+        <a href="{% url 'product_list' %}" class="btn btn-primary">View Products</a>
+    </div>
+</div>
+{% endblock %}
